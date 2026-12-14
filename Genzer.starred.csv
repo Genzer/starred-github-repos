@@ -536,7 +536,7 @@
 "crucial-project/serverless-shell","2021-12-08T13:19:47Z","https://github.com/crucial-project/serverless-shell","Shell scripting for serverless"
 "typesense/typesense","2021-12-04T04:59:52Z","https://github.com/typesense/typesense","Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences"
 "redwoodjs/graphql","2021-11-30T05:29:43Z","https://github.com/redwoodjs/graphql","RedwoodGraphQL"
-"restcli/restcli","2021-11-29T23:42:00Z","https://github.com/restcli/restcli","A rest-cli for intellij http-request. ---> https://blog.jetbrains.com/idea/2022/12/http-client-cli-run-requests-and-tests-on-ci/"
+"restcli/restcli","2021-11-29T23:42:00Z","https://github.com/restcli/restcli","A rest-cli for intellij http-request."
 "newren/git-filter-repo","2021-11-29T04:29:45Z","https://github.com/newren/git-filter-repo","Quickly rewrite git repository history (filter-branch replacement)"
 "laverdet/node-fibers","2021-11-24T03:29:35Z","https://github.com/laverdet/node-fibers","Fiber/coroutine support for v8 and node."
 "gilmarsquinelato/i18n-manager","2021-11-23T11:21:44Z","https://github.com/gilmarsquinelato/i18n-manager","Translation management app"
