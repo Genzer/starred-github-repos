@@ -543,7 +543,7 @@
 "whyboris/JSON-i18n-Editor","2021-11-23T11:21:42Z","https://github.com/whyboris/JSON-i18n-Editor","Translate your i18n JSONs for your website or app with this tool"
 "adrianlarion/useful-sed","2021-11-23T00:36:30Z","https://github.com/adrianlarion/useful-sed","Useful sed scripts & patterns. "
 "allinurl/goaccess","2021-11-21T18:28:38Z","https://github.com/allinurl/goaccess","GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser."
-"dapr/dapr","2021-11-16T00:28:36Z","https://github.com/dapr/dapr","Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration."
+"dapr/dapr","2021-11-16T00:28:36Z","https://github.com/dapr/dapr","Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted."
 "strang1ato/nhi","2021-11-14T03:46:29Z","https://github.com/strang1ato/nhi",":tv: Automatically capture all potentially useful information about each executed command (as well as its output) and get powerful querying mechanism"
 "openresty/docker-openresty","2021-11-11T23:40:00Z","https://github.com/openresty/docker-openresty","Docker tooling for OpenResty"
 "astralapp/astral","2021-11-07T10:44:56Z","https://github.com/astralapp/astral","Organize Your GitHub Stars With Ease"
