@@ -308,7 +308,7 @@
 "lcrilly/nginx2squid","2023-07-17T04:57:38Z","https://github.com/lcrilly/nginx2squid","PoC environment where NGINX proxies upstream via Squid forward proxy using HTTP CONNECT"
 "sleventyeleven/linuxprivchecker","2023-07-16T15:29:29Z","https://github.com/sleventyeleven/linuxprivchecker","linuxprivchecker.py -- a Linux Privilege Escalation Check Script"
 "TH3xACE/SUDO_KILLER","2023-07-16T15:28:39Z","https://github.com/TH3xACE/SUDO_KILLER","A tool designed to exploit a privilege escalation vulnerability in the sudo program on Unix-like systems. It takes advantage of a specific misconfiguration or flaw in sudo to gain elevated privileges on the system, essentially allowing a regular user to execute commands as the root user."
-"litestar-org/litestar","2023-07-16T15:10:37Z","https://github.com/litestar-org/litestar","Light, flexible and extensible ASGI framework | Built to scale"
+"litestar-org/litestar","2023-07-16T15:10:37Z","https://github.com/litestar-org/litestar","the light, flexible, and extensible ASGI framework built to scale"
 "purton-tech/barricade","2023-07-16T15:09:21Z","https://github.com/purton-tech/barricade","Quickly add user registration and logon to any application"
 "dosisod/refurb","2023-07-16T14:56:06Z","https://github.com/dosisod/refurb","A tool for refurbishing and modernizing Python codebases"
 "bradfitz/issue-tracker-behaviors","2023-07-09T09:43:58Z","https://github.com/bradfitz/issue-tracker-behaviors",
